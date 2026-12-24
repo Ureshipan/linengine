@@ -4,13 +4,13 @@ use rand::RngExt;
 
 
 pub struct Line {
-    pub p1: Point3D<u32>,
-    pub p2: Point3D<u32>,
+    pub p1: Point3D<f32>,
+    pub p2: Point3D<f32>,
     color: Color,
 }
 
 impl Line {
-    pub fn new(point1: Point3D<u32>, point2: Point3D<u32>, in_color: Option<Color>) -> Self {
+    pub fn new(point1: Point3D<f32>, point2: Point3D<f32>, in_color: Option<Color>) -> Self {
         let result_color: Color; 
         let mut rng = rand::rng();
         match in_color {

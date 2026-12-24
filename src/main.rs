@@ -2,6 +2,7 @@ mod render;
 mod line;
 mod camera;
 mod objects;
+mod math;
 
 use crate::render::Render;
 use crate::objects::Scene;
@@ -20,10 +21,10 @@ fn window_config() -> Conf {
 #[macroquad::main(window_config)]
 async fn main() {
     println!("Hello, world!");
-    let scene = Scene::new(None, None);
+    let mut scene = Scene::new(None, None);
     
     /**/
-    
+
     /**/
 
     loop {

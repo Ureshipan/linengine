@@ -1,14 +1,14 @@
 use euclid::default::Point3D;
 
 pub struct Camera {
-    pub place: Point3D<u32>,
+    pub place: Point3D<f32>,
     pub h_angle: f32,
     pub v_angle: f32,
 }
 
 impl Camera {
-    pub fn new(place: Option<Point3D<u32>>, h_angle: Option<f32>, v_angle: Option<f32>) -> Self {
-        let result_place: Point3D<u32>;
+    pub fn new(place: Option<Point3D<f32>>, h_angle: Option<f32>, v_angle: Option<f32>) -> Self {
+        let result_place: Point3D<f32>;
         let result_h_angle: f32;
         let result_v_angle: f32;
         match place {
@@ -26,7 +26,7 @@ impl Camera {
         return Self {place: result_place, h_angle: result_h_angle, v_angle: result_v_angle};
     }
 
-    pub fn move_self(mut self, delta: Point3D<u32>) {
+    pub fn move_self(mut self, delta: Point3D<f32>) {
         self.place.x += delta.x;
         self.place.y += delta.y;
         self.place.z += delta.z;
